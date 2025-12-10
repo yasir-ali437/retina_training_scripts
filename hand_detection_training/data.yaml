@@ -1,0 +1,4 @@
+train: /data1/yasir/Data/Hand_Dataset_Raw/train/images
+val: /data1/yasir/Data/Hand_Dataset_Raw/val/images
+nc: 1
+names: ['hand']

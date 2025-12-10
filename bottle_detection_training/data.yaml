@@ -1,0 +1,5 @@
+train: /data1/yasir/Data/Eat_Drink_Dataset_Filtered/train/images
+val: /data1/yasir/Data/Eat_Drink_Dataset_Filtered/val/images
+
+nc: 1
+names: ['bottle']
